@@ -1,0 +1,122 @@
+@font-face {
+  font-family: "Roboto";
+  src: url("./fonts/roboto-v51-latin-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Roboto";
+  src: url("./fonts/roboto-v51-latin-600.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #212121;
+  font-family: Roboto, sans-serif;
+  display: flex;
+  height: 100vh;
+  align-items: center;
+}
+
+.hero-section {
+  background-color: #1f2937;
+  flex: 1;
+  padding-inline: 10rem;
+  padding-block: 1rem 5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.5rem;
+  color: #f9faf8;
+  font-weight: 600;
+}
+
+.links {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+}
+
+.link {
+  text-decoration: none;
+  color: #cfd2d7;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.hero-content {
+  display: flex;
+  gap: 2rem;
+}
+
+.left-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.hero-title {
+  font-size: 3rem;
+  color: #f9faf8;
+  font-weight: 900;
+}
+
+.hero-description {
+  font-size: 1rem;
+  color: #cfd2d7;
+}
+
+.hero-button {
+  background-color: #3b82f6;
+  color: #f9faf8;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 0.25rem;
+}
+
+.hero-image {
+  background-color: #4b5563;
+  width: 100%;
+  height: 100%;
+}
+
+.right-content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.info-section {
+}
+
+.quote-section {
+}
+
+.cta-section {
+}
+
+.footer-section {
+}
