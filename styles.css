@@ -1,3 +1,9 @@
+:root {
+  --primary-color: #3b82f6;
+  --secondary-color: #f9faf8;
+  --border-roundness: 10px;
+}
+
 @font-face {
   font-family: "Roboto";
   src: url("./fonts/roboto-v51-latin-regular.woff2") format("woff2");
@@ -24,14 +30,18 @@ body {
   background-color: #212121;
   font-family: Roboto, sans-serif;
   display: flex;
-  height: 100vh;
-  align-items: center;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+section {
+  display: flex;
+  flex-direction: column;
+  padding-inline: 10rem;
 }
 
 .hero-section {
   background-color: #1f2937;
-  flex: 1;
-  padding-inline: 10rem;
   padding-block: 1rem 5rem;
   display: flex;
   flex-direction: column;
@@ -46,7 +56,7 @@ body {
 
 .logo {
   font-size: 1.5rem;
-  color: #f9faf8;
+  color: var(--secondary-color);
   font-weight: 600;
 }
 
@@ -79,7 +89,7 @@ body {
 
 .hero-title {
   font-size: 3rem;
-  color: #f9faf8;
+  color: var(--secondary-color);
   font-weight: 900;
 }
 
@@ -89,8 +99,8 @@ body {
 }
 
 .hero-button {
-  background-color: #3b82f6;
-  color: #f9faf8;
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
   padding: 0.5rem 1rem;
   border: none;
   border-radius: 0.25rem;
@@ -110,13 +120,91 @@ body {
 }
 
 .info-section {
+  gap: 1rem;
+  background-color: var(--secondary-color);
+  align-items: center;
+  padding-block: 5rem;
+}
+
+.info-header {
+  font-size: 36px;
+  font-weight: 900;
+}
+
+.info-container {
+  display: flex;
+  flex: 1;
+  gap: 1.5rem;
+}
+
+.info-item {
+  flex: 0 1 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  max-width: 150px;
+}
+
+.info-image {
+  aspect-ratio: 1/1;
+  border-radius: var(--border-roundness);
+  border: 3px solid var(--primary-color);
 }
 
 .quote-section {
+  background-color: #e5e7eb;
+  justify-content: center;
+  align-items: center;
+  padding-block: 5rem;
+}
+
+.quote {
+  font-size: 36px;
+  color: #1f2937;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.author {
+  font-size: 1.5rem;
+  font-weight: 600;
+  align-self: flex-end;
 }
 
 .cta-section {
+  display: flex;
+  padding-block: 3rem;
+  background: var(--secondary-color);
+}
+
+.cta-container {
+  display: flex;
+  justify-content: space-between;
+  background-color: var(--primary-color);
+  padding: 2rem 5rem;
+  border-radius: var(--border-roundness);
+}
+
+.cta-title-container {
+  color: var(--secondary-color);
+}
+
+.cta-btn {
+  color: var(--secondary-color);
+  background-color: var(--primary-color);
+  border: 2px solid white;
+  border-radius: var(--border-roundness);
+  padding: 1rem 2rem;
+  font-weight: 700;
 }
 
 .footer-section {
+  display: flex;
+  align-items: center;
+  background-color: #1f2937;
+  color: var(--secondary-color);
+  padding-block: 1rem;
 }
